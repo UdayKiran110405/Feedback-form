@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Feedback View</title>
+</head>
+<body>
+    <h2>Submitted Feedback</h2>
+    <ul>
+        {% for fb in feedbacks %}
+            <li><strong>{{ fb[1] }}</strong>: {{ fb[2] }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html> 

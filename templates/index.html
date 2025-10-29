@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+    <h2>Submit Your Feedback</h2>
+    {% if message %}
+        <p style="color:green;">{{ message }}</p>
+    {% endif %}
+    <form method="POST">
+        Name: <input type="text" name="name" required><br><br>
+        Comments: <textarea name="comments" required></textarea><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html> 
